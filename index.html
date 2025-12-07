@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>ওয়ার্ডপ্রেস ডেভেলপার ইন্টারভিউ টেমপ্লেট</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #000; padding: 6px; text-align: left; }
+    th { background: #ddd; }
+    .center { text-align: center; }
+  </style>
+</head>
+<body>
+  <h2 class="center">ওয়ার্ডপ্রেস ডেভেলপার ইন্টারভিউ টেমপ্লেট</h2>
+  <table>
+    <tr>
+      <th>ক্র.নং</th>
+      <th>ক্যাটাগরি</th>
+      <th>প্রশ্ন</th>
+      <th>সংক্ষেপ উত্তর</th>
+      <th>স্কোর (0‑5)</th>
+    </tr>
+
+    <tr><td>1</td><td>বেসিক</td><td>ওয়ার্ডপ্রেস কী?</td><td>একটি ওপেন সোর্স CMS, PHP &amp; MySQL ভিত্তিক।</td><td></td></tr>
+    <tr><td>2</td><td>বেসিক</td><td>থিম ও প্লাগইনের পার্থক্য কী?</td><td>থিম: ডিজাইন, প্লাগইন: ফাংশনালিটি।</td><td></td></tr>
+    <tr><td>3</td><td>বেসিক</td><td>নতুন ওয়েবসাইট সেটআপ ধাপ?</td><td>ডোমেইন+হোস্টিং → WP ইন্সটল → থিম/প্লাগইন → কনফিগার।</td><td></td></tr>
+    <tr><td>4</td><td>বেসিক</td><td>থিম কাস্টমাইজ করতে কোন ফাইল পরিবর্তন হয়?</td><td><code>functions.php</code>, <code>style.css</code>, <code>header.php</code>, <code>footer.php</code> ইত্যাদি।</td><td></td></tr>
+    <tr><td>5</td><td>থিম/প্লাগইন</td><td>কাস্টম থিম গুরুত্বপূর্ণ ফাইল?</td><td><code>index.php</code>, <code>style.css</code>, <code>functions.php</code>, <code>header.php</code>, <code>footer.php</code>, <code>single.php</code>।</td><td></td></tr>
+    <tr><td>6</td><td>থিম/প্লাগইন</td><td>চাইল্ড থিম ও প্যারেন্ট থিম পার্থক্য?</td><td>চাইল্ড থিম মূল থিমকে ছাড়াই কাস্টমাইজেশন দেয়।</td><td></td></tr>
+    <tr><td>7</td><td>থিম/প্লাগইন</td><td>কাস্টম পোস্ট টাইপ তৈরি কিভাবে?</td><td><code>register_post_type()</code> ব্যবহার।</td><td></td></tr>
+    <tr><td>8</td><td>থিম/প্লাগইন</td><td>কাস্টম ফিল্ড ও ট্যাক্সোনমি ব্যবহার কিভাবে?</td><td>ACF দিয়ে ফিল্ড, <code>register_taxonomy()</code> দিয়ে ট্যাক্সোনমি।</td><td></td></tr>
+    <tr><td>9</td><td>থিম/প্লাগইন</td><td>প্লাগইন তৈরি ও ইনস্টল করার ধাপ?</td><td>নতুন ফোল্ডার + PHP ফাইল + হেডার → <code>plugins</code> → অ্যাক্টিভেট।</td><td></td></tr>
+    <tr><td>10</td><td>PHP/CSS/JS</td><td>লুপ কী?</td><td>পোস্ট দেখানোর WP কাঠামো।</td><td></td></tr>
+    <tr><td>11</td><td>PHP/CSS/JS</td><td>হুক কী?</td><td>Action: ফাংশন চালায়; Filter: ডেটা পরিবর্তন করে।</td><td></td></tr>
+    <tr><td>12</td><td>PHP/CSS/JS</td><td>কাস্টম ওয়েজেট কিভাবে তৈরি করবেন?</td><td><code>WP_Widget</code> ক্লাস এক্সটেন্ড করে।</td><td></td></tr>
+    <tr><td>13</td><td>PHP/CSS/JS</td><td>CSS/JS যোগ করার সঠিক পদ্ধতি?</td><td><code>wp_enqueue_style()</code> ও <code>wp_enqueue_script()</code>।</td><td></td></tr>
+    <tr><td>14</td><td>ডাটাবেস/সিকিউরিটি</td><td>ডাটাবেস টেবিল উদাহরণ?</td><td><code>wp_posts</code>, <code>wp_users</code>, <code>wp_options</code>, <code>wp_terms</code>।</td><td></td></tr>
+    <tr><td>15</td><td>ডাটাবেস/সিকিউরিটি</td><td>SQL Injection/XSS প্রতিরোধ?</td><td>Prepared Statements, <code>esc_html()</code>, <code>wp_nonce_field()</code>.</td><td></td></tr>
+    <tr><td>16</td><td>ডাটাবেস/সিকিউরিটি</td><td>ব্যাকআপ ও রিস্টোর কিভাবে?</td><td>cPanel/Plugin দিয়ে ব্যাকআপ → Restore।</td><td></td></tr>
+    <tr><td>17</td><td>সমস্যা সমাধান</td><td>সাইট লোড না হলে করণীয়?</td><td>প্লাগইন/থিম ডি‑অ্যাক্টিভেট, WP_DEBUG, কনফিগারেশন চেক।</td><td></td></tr>
+    <tr><td>18</td><td>সমস্যা সমাধান</td><td>থিম/প্লাগইন কনফ্লিক্ট শনাক্ত?</td><td>এক এক করে ডি‑অ্যাক্টিভেট করে পরীক্ষা।</td><td></td></tr>
+    <tr><td>19</td><td>সমস্যা সমাধান</td><td>White Screen of Death সমাধান?</td><td>PHP error, প্লাগইন/থিম সমস্যা → WP_DEBUG দিয়ে চিহ্নিত।</td><td></td></tr>
+    <tr><td>20</td><td>অভিজ্ঞতা</td><td>আগে কোন ধরনের ওয়েবসাইট বানিয়েছেন?</td><td>ব্লগ, নিউজ, ই-কমার্স, কাস্টম পোর্টাল।</td><td></td></tr>
+    <tr><td>21</td><td>অভিজ্ঞতা</td><td>থিম/প্লাগইন বানানোর অভিজ্ঞতা?</td><td>ছোট থিম কাস্টমাইজেশন, কাস্টম পোস্ট/ফাংশন।</td><td></td></tr>
+    <tr><td>22</td><td>অভিজ্ঞতা</td><td>প্রকল্প ম্যানেজমেন্ট কিভাবে?</td><td>সময়সীমা অনুযায়ী কাজ, ক্লায়েন্ট রিকোয়্যারমেন্ট ট্র্যাক।</td><td></td></tr>
+    <tr><td>23</td><td>প্র্যাকটিক্যাল</td><td>কাস্টম পোস্ট টাইপ + ফিল্ড বানানো।</td><td>কোড দিয়ে ডেমো।</td><td></td></tr>
+    <tr><td>24</td><td>প্র্যাকটিক্যাল</td><td>হোমপেজে সর্বশেষ ৫টি পোস্ট দেখানো।</td><td><code>WP_Query</code> / <code>get_posts()</code> ব্যবহার।</td><td></td></tr>
+
+  </table>
+</body>
+</html>
